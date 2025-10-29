@@ -1,5 +1,7 @@
 Schrijf 1 ding dat je anders aan gaat pakken tijdens de komende sprint review
 
+ik ga betere vragen stellen over de feedback die ik ontvang 
+
 Beschrijf 2 verbeteringen die je in je readme hebt gemaakt sinds vorige keer.
 
 korter en duidelijker beschreven wat het project inhoud. duidelijkere kenmerken gedocumenteerd.
