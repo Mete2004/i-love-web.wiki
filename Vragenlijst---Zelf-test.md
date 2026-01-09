@@ -1,4 +1,5 @@
 **Ik weet hoe ik met GitHub iteratief kan werken, gebruik issues en sub-issues, en ik kan uitleggen wat een fork, clone, commit, push, pull, merge en conflict inhouden.**
+
 Ik weet hoe ik met GitHub iteratief kan werken door issues te maken voor taken en sub-issues voor kleinere stappen.
 Een fork is een kopie van een repository op mijn eigen account.
 Een clone is het lokaal downloaden van een repository.
