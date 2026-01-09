@@ -1,4 +1,4 @@
-**Ik weet hoe ik met GitHub iteratief kan werken, gebruik issues en sub-issues, en ik kan uitleggen wat een fork, clone, commit, push, pull, merge en conflict inhouden.**
+_**Ik weet hoe ik met GitHub iteratief kan werken, gebruik issues en sub-issues, en ik kan uitleggen wat een fork, clone, commit, push, pull, merge en conflict inhouden.**_
 
 Ik weet hoe ik met GitHub iteratief kan werken door issues te maken voor taken en sub-issues voor kleinere stappen.
 Een fork is een kopie van een repository op mijn eigen account.
@@ -7,13 +7,13 @@ Een commit slaat een wijziging op met een bericht.
 Met push stuur ik commits naar GitHub en met pull haal ik nieuwe wijzigingen binnen.
 Een merge voegt code samen en een conflict ontstaat als Git niet weet welke wijziging klopt.
 
-**Ik weet van HTML wat elementen, tags en attributen zijn, en hoe ik mijn HTML kan valideren, en van CSS wat selectors, properties, values, units en combinators zijn.**
+_**Ik weet van HTML wat elementen, tags en attributen zijn, en hoe ik mijn HTML kan valideren, en van CSS wat selectors, properties, values, units en combinators zijn.**_
 
 Ik weet dat HTML-elementen bestaan uit tags met eventueel attributen.
 Ik kan mijn HTML valideren om fouten te vinden.
 In CSS weet ik wat selectors, properties, values, units en combinators zijn en hoe ik ze toepas.
  
-**Ik weet hoe ik Figma kan gebruiken om te variëren, hoe ik interactieve prototypes kan maken, en ik kan inschatten op welk moment ik verder ga in code.**
+_**Ik weet hoe ik Figma kan gebruiken om te variëren, hoe ik interactieve prototypes kan maken, en ik kan inschatten op welk moment ik verder ga in code.**_
 
 Ik weet hoe ik in Figma kan variëren in ontwerpen, interactieve prototypes kan maken en kan inschatten wanneer het ontwerp goed genoeg is om verder te gaan in code.
  
