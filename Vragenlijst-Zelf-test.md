@@ -104,6 +104,8 @@ Ik weet hoe ik met querySelector, addEventListener en classList micro-interactie
 
 59/60 punten
 
+
+
 **Reflectie**
 
 Uit deze zelftest blijkt dat ik de meeste onderdelen goed beheers. Ik begrijp hoe ik moet werken met GitHub, HTML, CSS, Figma, toegankelijkheid en JavaScript op basisniveau. Veel onderwerpen kan ik niet alleen uitleggen, maar ook toepassen in mijn projecten.
