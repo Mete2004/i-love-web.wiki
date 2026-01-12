@@ -103,3 +103,9 @@ _**Ik weet wat UI events en event properties zijn, hoe ik verschillende UI event
 Ik weet hoe ik met querySelector, addEventListener en classList micro-interacties toevoeg via het DOM.
 
 59/60 punten
+
+**Reflectie**
+
+Uit deze zelftest blijkt dat ik de meeste onderdelen goed beheers. Ik begrijp hoe ik moet werken met GitHub, HTML, CSS, Figma, toegankelijkheid en JavaScript op basisniveau. Veel onderwerpen kan ik niet alleen uitleggen, maar ook toepassen in mijn projecten.
+
+Bij programmeren merk ik dat ik de basis begrijp, maar het nog niet altijd zelfstandig kan toepassen. Dit is een punt waar ik meer moet oefenen. Over het algemeen ben ik tevreden met mijn resultaat en zie ik duidelijk waar ik mezelf verder kan verbeteren.
