@@ -1,0 +1,2 @@
+### Nieuw voor mij: 
+gebruik van :has() in CSS. Slim voor context-based styling, maar opletten met browser support. De manier waarop :has() is toegepast vond ik slim, omdat je hiermee conditioneel kunt stylen zonder extra classes.
