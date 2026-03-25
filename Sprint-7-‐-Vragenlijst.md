@@ -40,18 +40,65 @@ client: browser
 server: nodejs 
 
 10. Ik weet wat een REST API is, wat valide JSON data is en kan JSON data fetchen van verschillende API endpoints
+
+Ik kan JSON data fetchen van verschillende endpoints, valide JSON data is volgensmij checken of de structuur van de data klopt. 
+
 11. Ik kan data uit een REST API filteren, sorteren of doorzoeken door query parameters aan te passen
+
+jazeker, bijvoorbeeld door ?district=nieuw-west.
+
 12. Ik kan uitleggen wat Liquid doet, wat een view is, wat server-side rendering inhoudt en hoe ik data aan een view meegeef om dynamische HTML te renderen
+
+Liquid is een template taal waarmee je dynamisch HTML kan maken, in de view kun je de liquid variabelen aantonen. server-side is eigenlijk dat de server eerst de HTML met data vult en daarna pas naar de browser stuurt.
+
 13. Ik weet hoe ik in Liquid partials kan maken en gebruiken, en data mee kan geven aan partials
+
+jazeker, ik maak best vaak gebruik van partials en data meegeven. om een voorbeeld te geven, ik heb een partial voor de User Generated Content (comment) aangemaakt en deze gerenderd in de details.liquid. Hier geef ik de data mee: story, reacties, hascomment, success en error
+
 14. Ik weet hoe ik verschillende Liquid filters toe kan passen en waar ik kan vinden hoe ze werken
+
+jazeker, ik heb dit gebruikt voor het tonen van de datum van de reacties. In eerste instantie kreeg je een hele timestamp vervolgens heb ik | date: "%d-%m-%Y"; gebruikt om alleen dag maand en jaar te tonen. Liever had ik wel "Maart" ipv. "03" maar zodra ik de %m hoofdletter maakte kreeg ik "00" te zien. Hoogstwaarschijnlijk te maken met de directus.
+
 15. Ik heb een strategie voor het debuggen van dynamische data in Liquid views met het json filter
+
+Niet echt
+
 16. Ik weet wat control flow in Liquid is, en hoe ik if en for loops kan gebruiken in een Liquid view
+
+ja, om alle reacties te tonen gebruik ik for en bijvoorbeeld om een empty state te tonen gebruik ik if.
+
 17. Ik weet wat variabelen, objects, functions, keywords, arrays, strings, statements en expressions zijn in JavaScript
+
+variabelen is om data op te slaan, objects en arrays is om data te groeperen, functions zijn herbruikbare code die je kan uitvoeren, keywords zijn woorden zoals let en if, strings gebruiken we voor stukjes tekst, voor statements en espressions heb ik een ezelsbrug: statement= actie expression= uitkomst.
+
 18. Ik snap wat de async en await keywords doen in JavaScript code, en wat die te maken hebben met promises
+
+ja, async maakt het await mogelijk en await wacht op het resultaat. promises is volgensmij de fetch die je terug krijgt.
+
 19. Ik begrijp het verschil tussen client-side JS en server-side JS en kan uitleggen waarom JS in browsers onbetrouwbaarder is dan NodeJS
+
+ja de client-side Js draait in de browser van de gerbuiker en de server-side js op de server. het is onbetrouwbaarder omdat de gebruiker de js kan aapassen en of uitschakelen, waardoor je er niet op kunt vertrouwen. De server-side js kan niet aangepast worden door de gebruiker waardoor het veiliger is.
+
 20. Ik kan gebruikers via een formulier data met een POST naar mijn server laten sturen, dit bewaren in een variabele en gebruiken in views
+
+jazeker, in mijn geval is dit een reactie kunnen plaatsten onder elke nieuwsartikel. 
+
 21. Ik kan naar de server gePOSTe formulier data bewaren in een REST API en weet die weer terug te vinden via een filter
+
+hier heb ik gebruik van gemaakt, om natuurlijk de reacties te tonen die bij de juiste artikel horen. ik stuur de story id mee tijdens het posten van een reactie en vervolgens alleen die story id ophalen via GET.
+
 22. Ik weet hoe ik Content First en mock data in kan zetten om snel een HTML prototype te maken met server-side code
+
+Jazeker, eerst de inhoud voor dat ik en design maak / bedenk, omdat het belangrijk is om eerst te weten watvoor en hieveel data er is voordat ik een design bedenk. en mock data dus nep data om en functionaliteiten te testen. 
+
 23. Ik weet hoe ik verschillende UI states uit de UI stack kan verwerken in mijn views, en hoe ik daarin feedforward en feedback mix
+
+jazeker
+
 24. Ik weet dat ik niet weet hoeveel verschillende devices, operating systems, browsers, versies en varianten daarvan er in gebruik zijn en wat dat betekent voor testen
+
+
 25. Ik weet wat Progressive Enhancement betekent, en ken minimaal vijf strategieën om dat toe te passen in mijn HTML, CSS en JS, waaronder feature detection
+
+ja, progtessive enhancement betekent dat ik eerst een basis bouw die voor iedereen werkt en daarna extras toevoeg voor betere browsers.
+
