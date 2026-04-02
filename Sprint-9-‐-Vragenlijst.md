@@ -97,8 +97,15 @@ jazeker
 
 24. Ik weet dat ik niet weet hoeveel verschillende devices, operating systems, browsers, versies en varianten daarvan er in gebruik zijn en wat dat betekent voor testen
 
+jazeker, dat betekent dat ik mijn website moet gaan testen voor eindgebruikers in verschillende browsers en devices.
 
 25. Ik weet wat Progressive Enhancement betekent, en ken minimaal vijf strategieën om dat toe te passen in mijn HTML, CSS en JS, waaronder feature detection
 
-ja, progtessive enhancement betekent dat ik eerst een basis bouw die voor iedereen werkt en daarna extras toevoeg voor betere browsers.
+ja, progtessive enhancement betekent dat ik eerst een basis bouw die voor iedereen werkt en daarna extras toevoeg voor betere browsers. 
+
+@support
+cascade 
+Media querys
+polyfills
+progressive enhancement binnen HTML
 
