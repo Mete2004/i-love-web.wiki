@@ -23,14 +23,18 @@ je hebt query parameters bijvoorbeeld ?id=10
 
 jazeker
 
+``app.get('/oost', async function (req, res) {``
+
 7. Ik weet wat de request en response argumenten zijn binnen een route callback functie in Express, en welke ik waarvoor kan gebruiken
 
-request gebruik je om data op te halen zoals utl parameters forms etc
+request gebruik je om data op te halen zoals url parameters 
 response gebruik je om data terug te sturen zoals een pagina of een redirect 
 
 8. Ik weet wat een query parameter is, hoe ik die kan gebruiken in server-side code, en hoe ik die via links en formulieren kan veranderen
 
 query parameter is extra info in de url zoals ?id=10, deze kan je in de server-side code uitlezen met req.query. je kan het aanpassen via links en via formulieren. 
+
+``<a href="/details/{{ story.id }}"``
 
 9. Ik snap wat HTTP is, kan het verschil tussen GET en POST methods uitleggen, en snap dat mijn NodeJS code zowel server als client is
 
@@ -42,6 +46,12 @@ server: nodejs
 10. Ik weet wat een REST API is, wat valide JSON data is en kan JSON data fetchen van verschillende API endpoints
 
 Ik kan JSON data fetchen van verschillende endpoints, valide JSON data is volgensmij checken of de structuur van de data klopt. 
+
+``async function getComments() {
+  const res = await fetch("https://fdnd-agency.directus.app/items/buurtcampuskrant_stories_comments");
+  const data = await res.json();
+  return data.data;
+}``
 
 11. Ik kan data uit een REST API filteren, sorteren of doorzoeken door query parameters aan te passen
 
@@ -66,6 +76,18 @@ Niet echt
 16. Ik weet wat control flow in Liquid is, en hoe ik if en for loops kan gebruiken in een Liquid view
 
 ja, om alle reacties te tonen gebruik ik for en bijvoorbeeld om een empty state te tonen gebruik ik if.
+
+``
+             {% if hasComments %}
+                {% for reactie in reacties %}
+                <div class="comment">
+                    <p class="comment-name">{{ reactie.name }}</p>
+                    <p class="comment-text">{{ reactie.comment }}</p>
+                    <p class="comment-date">{{ reactie.date_created | date:"%d %B %Y" }}</p>
+                </div>
+                {% endfor %}
+            {% endif %}
+``
 
 17. Ik weet wat variabelen, objects, functions, keywords, arrays, strings, statements en expressions zijn in JavaScript
 
