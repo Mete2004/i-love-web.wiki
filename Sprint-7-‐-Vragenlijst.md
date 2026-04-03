@@ -1,6 +1,6 @@
 1. Ik kan uitleggen wat NodeJS, Express en Liquid zijn, hoe die samenwerken, en hoe ik daarmee lokaal een server kan maken
 
-Dankzij NodeJS kan ik Javascript op de server draaien. Express dus server,js is soort framework wat makkelijker maakt om server en routes te maken. Met liquid gebruiken we om dynamische data te genereren. 
+Met NodeJS kan ik Javascript op de server draaien. Express dus server,js is soort framework wat makkelijker maakt om server en routes te maken. Met liquid gebruiken we om dynamische data te genereren. 
 
 2. Ik weet wat het doel van package.json is, heb met npm packages geïnstalleerd en weet hoe ik die gebruik in mijn server code
 
@@ -25,12 +25,11 @@ jazeker
 
 7. Ik weet wat de request en response argumenten zijn binnen een route callback functie in Express, en welke ik waarvoor kan gebruiken
 
-request gebruik je om data op te halen zoals utl parameters forms etc
-response gebruik je om data terug te sturen zoals een pagina of een redirect 
+ik heb ermee gewerkt, maar ik begrijp het concept nog niet helemaal.
 
 8. Ik weet wat een query parameter is, hoe ik die kan gebruiken in server-side code, en hoe ik die via links en formulieren kan veranderen
 
-query parameter is extra info in de url zoals ?id=10, deze kan je in de server-side code uitlezen met req.query. je kan het aanpassen via links en via formulieren. 
+query parameter is extra info in de url zoals ?id=10, deze kan je in de server-side code uitlezen. je kan het aanpassen via links en via formulieren. 
 
 9. Ik snap wat HTTP is, kan het verschil tussen GET en POST methods uitleggen, en snap dat mijn NodeJS code zowel server als client is
 
@@ -65,11 +64,11 @@ Niet echt
 
 16. Ik weet wat control flow in Liquid is, en hoe ik if en for loops kan gebruiken in een Liquid view
 
-ja, om alle reacties te tonen gebruik ik for en bijvoorbeeld om een empty state te tonen gebruik ik if.
+ik heb er een keer mee gewerkt, maar begrijp het niet helemaal.
 
 17. Ik weet wat variabelen, objects, functions, keywords, arrays, strings, statements en expressions zijn in JavaScript
 
-variabelen is om data op te slaan, objects en arrays is om data te groeperen, functions zijn herbruikbare code die je kan uitvoeren, keywords zijn woorden zoals let en if, strings gebruiken we voor stukjes tekst, voor statements en espressions heb ik een ezelsbrug: statement= actie expression= uitkomst.
+variabelen is om data op te slaan, objects en arrays is om data te groeperen, functions zijn herbruikbare code die je kan uitvoeren, keywords ken ik nog niet, strings gebruiken we voor stukjes tekst, statements en espressions nog niet echt kennis over.
 
 18. Ik snap wat de async en await keywords doen in JavaScript code, en wat die te maken hebben met promises
 
@@ -77,7 +76,7 @@ ja, async maakt het await mogelijk en await wacht op het resultaat. promises is 
 
 19. Ik begrijp het verschil tussen client-side JS en server-side JS en kan uitleggen waarom JS in browsers onbetrouwbaarder is dan NodeJS
 
-ja de client-side Js draait in de browser van de gerbuiker en de server-side js op de server. het is onbetrouwbaarder omdat de gebruiker de js kan aapassen en of uitschakelen, waardoor je er niet op kunt vertrouwen. De server-side js kan niet aangepast worden door de gebruiker waardoor het veiliger is.
+ja, de client-side Js draait in de browser van de gerbuiker en de server-side js op de server. Ik weet niet waarom JS in browsers obetrouwbaarder is dan NodeJS.
 
 20. Ik kan gebruikers via een formulier data met een POST naar mijn server laten sturen, dit bewaren in een variabele en gebruiken in views
 
