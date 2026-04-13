@@ -107,3 +107,30 @@ Niet zoveel nog, een paar zoals if/else en for.
 
 Welke User preference media features ga jij toepassen in jouw project?
 @media (prefers-color-scheme) & @media (prefers-reduced-motion).
+
+# Sprint 10 
+
+## 13 apr
+
+* Leg uit hoe je de feature kunt testen, veranderen of uitzetten in verschillende browsers
+
+Je gaat via de devtools naar netwerk, en vervolgens zet je de font uit/ oftewel blokkeren. Zo kun je het testen
+
+* Leg uit welke extensies hiervoor ingezet kunnen worden, en hoe makkelijk die werken 
+
+Whatfont: hiermee kun je zien welke font wordt gebruikt op de website.
+Web developer extention: hiermee kun je de font uitzetten
+
+* Leg uit waar normale eindgebruikers tegenaan lopen; wij web developers zijn een uitzondering
+
+Trage website 
+
+Fonts laden niet, en dit kan zorgen voor rare tekens op de website
+
+Adblock kan font blokkeren 
+
+* Leg uit hoe je de problemen zou kunnen oplossen of voorkomen 
+
+Je zou gebruik kunnen maken van een fallback
+
+fonts lokaal hosten 
