@@ -6,9 +6,13 @@ Ja, soms is client-side handiger. bvb voor als je niet wil dat de hele pagina re
 
 Hiervoor maak ik meestal gebruik van console.log, niet echt gebruik gemaakt van andere methodes. 
 
-3. Ik kan GET en POST routes aanmaken en request parameters gebruiken 
+3. Ik kan GET en POST routes aanmaken en request parameters gebruiken (2/3)
 
-jazeker, [voorbeeld](https://github.com/Mete2004/user-experience-enhanced-website/blob/6bc4c28a9bc3f9a1b9ffd36a1781953d53385c66/server.js#L55-L59)
+jazeker, 
+
+- [Voorbeeld 1](https://github.com/Mete2004/user-experience-enhanced-website/blob/6bc4c28a9bc3f9a1b9ffd36a1781953d53385c66/server.js#L55-L59) 
+
+- [Voorbeeld 2](https://github.com/Mete2004/user-experience-enhanced-website/blob/6bc4c28a9bc3f9a1b9ffd36a1781953d53385c66/server.js#L65)
 
 4. Ik kan server-side JSON data fetchen uit een REST API
 5. Ik kan data uit een REST API filteren, sorteren en zoeken via query parameters
