@@ -1,6 +1,15 @@
-1. Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten
-2. Ik heb een strategie voor server-side JavaScript debuggen, voor client-side JavaScript debuggen, en voor Liquid code debuggen 
+1. Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten (2/3)
+
+Ja, soms is client-side handiger. bvb voor als je niet wil dat de hele pagina refresht bij filteren. Met client side kan je specifieke secties aanspreken. 
+
+2. Ik heb een strategie voor server-side JavaScript debuggen, voor client-side JavaScript debuggen, en voor Liquid code debuggen (2/3)
+
+Hiervoor maak ik meestal gebruik van console.log, niet echt gebruik gemaakt van andere methodes. 
+
 3. Ik kan GET en POST routes aanmaken en request parameters gebruiken 
+
+jazeker, [voorbeeld](https://github.com/Mete2004/user-experience-enhanced-website/blob/6bc4c28a9bc3f9a1b9ffd36a1781953d53385c66/server.js#L55-L59)
+
 4. Ik kan server-side JSON data fetchen uit een REST API
 5. Ik kan data uit een REST API filteren, sorteren en zoeken via query parameters
 6. Ik snap wat de async en await keywords doen in JavaScript code
