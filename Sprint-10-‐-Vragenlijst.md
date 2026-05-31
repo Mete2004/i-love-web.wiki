@@ -104,3 +104,5 @@ Niet mee geëxperimenteerd.
 25. Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS (2/3)
 
 ja, bvb met mediaquerys en support. in js kun je gebruik maken van if statement
+
+(42/75)
