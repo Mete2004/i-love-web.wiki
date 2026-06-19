@@ -59,9 +59,13 @@ jazeker
 
 12. Ik weet hoe ik met client-side JS de UX kan verbeteren, rekening houdend met progressive enhancement (2/3)
 
-jazeker, in dit geval heb ik een hamburger menu gemaakt met html en css, met js heb ik een animatie toegevoegd
+jazeker, in dit geval heb ik een carousel gemaakt die een auto play heeft en stopt zodra de gebruiker interactie heeft met de carousel, Ook heb ik rekening gehouden met progressive enhancement waardoor je de afbeeldingen ook kunt bekijken zonder Javascript. 
 
-13. Ik weet hoe ik binnen HTML, CSS en client-side JS nieuwe technieken toe kan passen, rekening houdend met oudere browsers (1/3)
+13. Ik weet hoe ik binnen HTML, CSS en client-side JS nieuwe technieken toe kan passen, rekening houdend met oudere browsers (2/3)
+
+jazeker, ik heb gebruik gemaakt van @support om te checken of de browser het wel ondersteund 
+
+[voorbeeld](https://github.com/Mete2004/proof-of-concept/blob/f536c4dcf4479b6cf798add56d85305b0b0e80ec/public/styles/style.css#L745-L769)
 
 14. Ik weet wat objecten, arrays, strings, loops, variabelen, functies en parameters zijn, en kan die in JavaScript inzetten (2/3)
 
@@ -79,9 +83,9 @@ jazeker
 
 Niet mee geëxperimenteerd 
 
-18. Ik weet de eerste regel van ARIA, en wat dat betekent voor hoe ik HTML schrijf (0/3)
+18. Ik weet de eerste regel van ARIA, en wat dat betekent voor hoe ik HTML schrijf (1/3)
 
-niet echt
+Ik denk dat je ARIA alleen gebruikt als je het niet op een andere manier kan doen.
 
 19. Ik weet wat layout shifts zijn, door wat ze veroorzaakt worden, hoe ik ze kan meten en hoe ik ze kan oplossen (3/3)
 
@@ -98,6 +102,8 @@ ja, zo kan je de gebruiker het gevoel geven dat de website sneller is. er zijn v
 22. Ik kan UI states in meerdere lagen van progressive enhancement inzetten om de UX te verbeteren (2/3)
 
 Ja zeker.
+
+[Voorbeeld](https://github.com/Mete2004/proof-of-concept/blob/f536c4dcf4479b6cf798add56d85305b0b0e80ec/public/styles/style.css#L745-L769)
 
 23. Ik kan een UI leuker en prettiger maken, zonder de core functionaliteit uit het oog te verliezen (2/3)
 
