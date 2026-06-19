@@ -117,4 +117,7 @@ Niet mee geëxperimenteerd.
 
 ja, bvb met mediaquerys en support. in js kun je gebruik maken van if statement
 
-(42/75)
+[Voorbeeld 1](https://github.com/Mete2004/proof-of-concept/blob/f536c4dcf4479b6cf798add56d85305b0b0e80ec/public/styles/style.css#L748)
+[Voorbeeld 2](https://github.com/Mete2004/proof-of-concept/blob/f536c4dcf4479b6cf798add56d85305b0b0e80ec/public/js/script.js#L39)
+
+(48/75)
