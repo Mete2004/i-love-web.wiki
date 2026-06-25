@@ -49,3 +49,12 @@ De presentatie gaf een goed beeld van hoe grootschalige e-commerce platforms wor
 - Een LLM leert van bestaande data, jij leert van wat je zelf maakt.
 - We moeten niet zomaar iets bouwen, maar goede dingen maken.
 - Op een Mac kun je voiceover gebruiken om tekst te laten voorlezen (screenreader)
+
+## Lezing Joes Koppers
+### Aantekeningen 
+
+- UI/UX Designer en Developer.
+- Afgestudeerd aan de kunstacademie.
+- https://use.media/
+- Richt zich vooral op gebruikerservaring (UX), interactie en animaties. Vindt het belangrijk hoe een gebruiker een website of applicatie ervaart en ermee omgaat.
+- Handige tool: https://clippingmagic.com/ (voor het eenvoudig verwijderen van achtergronden uit afbeeldingen).
