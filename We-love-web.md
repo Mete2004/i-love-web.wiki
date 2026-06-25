@@ -58,3 +58,20 @@ De presentatie gaf een goed beeld van hoe grootschalige e-commerce platforms wor
 - https://use.media/
 - Richt zich vooral op gebruikerservaring (UX), interactie en animaties. Vindt het belangrijk hoe een gebruiker een website of applicatie ervaart en ermee omgaat.
 - Handige tool: https://clippingmagic.com/ (voor het eenvoudig verwijderen van achtergronden uit afbeeldingen).
+
+## Lezing Bikkelhart 
+### Aantekeningen 
+
+Tijdens dit college kregen we een presentatie van Bikkelhart, een digitaal ontwerpbureau uit Amsterdam. Het bedrijf richt zich vooral op UX, frontend, design en digitale strategie. Ze ontwikkelen digitale producten die niet alleen mooi zijn, maar ook prettig werken voor de gebruiker.
+
+Een belangrijk onderwerp was UX Research. Hierbij doe je onderzoek naar gebruikers om te ontdekken wat zij nodig hebben en waar zij tegenaan lopen. Dit kan bijvoorbeeld met interviews, enquêtes of gebruikerstesten. Zo voorkom je dat je beslissingen maakt op basis van aannames.
+
+Ook werd verteld dat UX Research vaak wordt overgeslagen omdat het veel tijd en geld kost. Toch is het belangrijk, omdat je hierdoor betere producten maakt die aansluiten bij de doelgroep.
+
+Daarnaast ging het over de rol van AI binnen UX Research. AI kan helpen met het maken van persona's, het bedenken van onderzoeksvragen en het testen van ideeën. Dit wordt ook wel Synthetic User Research genoemd. AI is een handige aanvulling, maar kan echte gebruikers niet vervangen, omdat het geen echte emoties of ervaringen heeft.
+
+**Wat ik heb geleerd**
+- UX Research helpt om gebruikers beter te begrijpen.
+- Je moet niet uitgaan van je eigen aannames.
+- AI kan onderzoek sneller maken, maar vervangt echte gebruikers niet.
+- Een goed digitaal product is zowel gebruiksvriendelijk als aantrekkelijk.
