@@ -23,4 +23,4 @@
 
 **Wat neem je mee uit het living standards artikel?**
 
-Ik heb geëxperimenteerd met de overflow visible van de img. ik heb geleerd dat de default setting van de browser de overflow op clip zet en ik dit kan aanpassen in de code. Ik heb een leuk voorbeeld gemaakt op [Codepen](https://codepen.io/editor/Mete2004/pen/01a0b4c5-0d42-7c83-8e67-fa9e08d34238)
+- Ik heb geëxperimenteerd met de overflow visible van de img. ik heb geleerd dat de default setting van de browser de overflow op clip zet en ik dit kan aanpassen in de code. Ik heb een leuk voorbeeld gemaakt op [Codepen](https://codepen.io/editor/Mete2004/pen/01a0b4c5-0d42-7c83-8e67-fa9e08d34238)
