@@ -59,5 +59,8 @@
 30. Ik kan meewerken in een Scrum/Agile werkwijze (planning poker, MoSCoW, refinement, sprintplanning, retrospectives).
 - Ik heb gewerkt met veel van de onderdelen, waaronder planning poker en MoSCoW.
 31. Ik kan de voortgang van een project inzichtelijk maken (bijv. met een burndown/burnup chart en projectboard).
+- Ik heb alleen gewerkt met een projectboard 
 32. Ik kan een project professioneel opleveren, inclusief documentatie voor overdracht (quality assurance/handover).
+- Niet echt mee gewerkt
 33. Ik kan een project live zetten via een hostingdienst (zoals Netlify) en begrijp de basis van DNS.
+- Jazeker
