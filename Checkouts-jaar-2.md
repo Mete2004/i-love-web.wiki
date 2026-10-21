@@ -36,5 +36,5 @@
 3. Hoe helpt BEM om CSS overzichtelijk te houden naarmate een project groeit?
 - BEM maakt duidelijk welke CSS bij welk component hoort. Hierdoor voorkom je verwarrende classnamen
 4. Waar liep je tegenaan bij het herstructureren van je componenten, en hoe heb je dat opgelost?
-- Het herstructureren van de componenten verliep goed, we waren het eens met de keuzes.
+- Het herstructureren van de componenten verliep goed, we waren het eens met de indeling.
 
