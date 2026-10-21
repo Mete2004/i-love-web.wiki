@@ -30,7 +30,7 @@
 ## 21 oktober
 
 1. Wat is het verschil tussen een atom, molecule en organism? Geef een voorbeeld uit je eigen project.
-- Atom gaat over de kleine componenten zoals een link, een molecule is een groep van atoms bvb een groep van links (navigatie) en een organism  is een groep van molecules bvb een header. 
+- Atom gaat over de kleine componenten zoals een link, een molecule is een groep van atoms bvb een groep van links (navigatie) en een organism  is een groep van molecules bvb een header. [PR component structure](https://github.com/fdnd-agency/snappthis/pull/262)
 2. Waarom is consistente naamgeving belangrijk in een team?
 - Zodat het duidelijk en helder blijft voor alle teamleden 
 3. Hoe helpt BEM om CSS overzichtelijk te houden naarmate een project groeit?
