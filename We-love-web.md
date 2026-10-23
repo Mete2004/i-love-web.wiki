@@ -75,3 +75,12 @@ Daarnaast ging het over de rol van AI binnen UX Research. AI kan helpen met het 
 - Je moet niet uitgaan van je eigen aannames.
 - AI kan onderzoek sneller maken, maar vervangt echte gebruikers niet.
 - Een goed digitaal product is zowel gebruiksvriendelijk als aantrekkelijk.
+
+## Lezing Toegankelijkheid Schiphol
+
+### Aantekeningen 
+
+
+
+**Wat ik heb geleerd**
+
