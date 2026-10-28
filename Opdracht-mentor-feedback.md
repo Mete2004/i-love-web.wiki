@@ -1,1 +1,16 @@
-.
+- Je bent een keer per twee weken aanwezig op het afgesproken moment
+Tekort -|--------------------------- Teveel
+- Je stapt actief op eerstejaars studenten af om ze te helpen
+Tekort -------------|--------------- Teveel
+- Je luistert, vat samen en vraagt door bij het helpen van studenten
+Tekort ---------------------------- Teveel
+- Je bereidt de workshops voor en helpt de studenten bij de opdracht die ze krijgen
+Tekort ---------------------------- Teveel
+- Je beantwoordt vragen over HTML, CSS en JS
+Tekort ---------------------------- Teveel
+- Je doet code & design reviews op leertaken en geeft feedback in issues van eerstejaars
+Tekort ---------------------------- Teveel
+- Je houdt de squad leader van jaar 1 op de hoogte van de vorderingen van eerstejaars studenten die je begeleidt
+Tekort ---------------------------- Teveel
+- Optioneel: Als je het leuk vindt, mag je zelf een workshop of presentatie geven
+Tekort ---------------------------- Teveel
