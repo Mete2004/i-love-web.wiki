@@ -80,7 +80,24 @@ Daarnaast ging het over de rol van AI binnen UX Research. AI kan helpen met het 
 
 ### Aantekeningen 
 
+Eerste regel van ARIA: gebruik geen ARIA als het niet nodig is. ARIA overschrijft de betekenis van native HTML, bijvoorbeeld van een link.
+Als je HTML goed gebruikt, is het uit zichzelf al toegankelijk.
+Toegankelijkheid gaat over meer dan blindheid: ook motorische, auditieve en cognitieve beperkingen, vermoeidheid en ouderdom.
+Het kleurcontrast op websites is vaak te laag om goed te lezen.
+Laat mensen uit de doelgroep zelf testen, bijvoorbeeld een slechtziende voor een website of een rolstoelgebruiker bij een noodsituatie.
 
+Voorbeeld van uitsluiting op Schiphol
+Een dove reiziger wil de assistentiepaal gebruiken. Op de website staat een formulier met een aantal vaste opties, maar wat als jouw situatie daar niet tussen staat? Het formulier was bovendien alleen in het Nederlands. Inmiddels is de PRM-paal (Passenger Reduced Mobility) vernieuwd en voldoet hij aan alle Europese toegankelijkheidseisen.
 
-**Wat ik heb geleerd**
+Veelvoorkomende fouten
+Bij een audit van de Accessibility-cursus werden op 4 websites samen 148 problemen gevonden. Veel daarvan kwamen hierop neer:
+
+Een focus-state ontwerpen werd vergeten. Die verdient net zoveel aandacht als een hover.
+Kleurcontrast werd per scherm gecontroleerd in plaats van één keer op het hele kleurenpalet.
+Witte tekst op een oranje knop: te weinig contrast.
+Alt-tekst bij decoratieve afbeeldingen, waar die niet nodig is.
+Geen alt-tekst bij afbeeldingen die wél belangrijk zijn.
+Knoppen waarvan de tekst niet zegt wat ze doen.
+Tekst in een andere taal dan de rest van de pagina.
+Een menu dat opent bij hover, maar daarna niet meer dichtgaat.
 
