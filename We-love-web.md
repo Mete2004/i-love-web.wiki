@@ -101,3 +101,22 @@ Bij een audit van de Accessibility-cursus werden op 4 websites samen 148 problem
 - Tekst in een andere taal dan de rest van de pagina.
 - Een menu dat opent bij hover, maar daarna niet meer dichtgaat.
 
+## Lezing CYD
+
+Vrijdag kwam CYD langs bij We Love Web. Ze liet haar portfolio zien en vertelde vooral over het designproces erachter, zoals moodboards, inspiratie en hoe creatief je kunt zijn bij het maken van je eigen portfolio. De lezing was vooral bedoeld als inspiratie voor ons als studenten om zelf ook creatiever met ons portfolio om te gaan.
+
+Wat mij het meest bijbleef: het is helemaal niet erg dat je steeds nieuwe ideeën tegenkomt. Je kunt die juist verzamelen, van verschillende platforms, en ze bij elkaar zetten op een moodboard. Daarnaast vond ik het een goede tip om minimaal één keer per jaar een nieuw portfolio te maken, zodat je nieuwe ideeën en wat je geleerd hebt er ook echt in terugkomen.
+
+### Aantekeningen
+
+- Nieuwe ideeën blijven tegenkomen is normaal, verzamel ze in plaats van ze te negeren
+- Haal inspiratie uit verschillende platforms (bijv. Pinterest, Dribbble, Awwwards, Instagram)
+- Gebruik een moodboard om al je ideeën en inspiratie overzichtelijk bij elkaar te zetten
+- Maak minimaal één keer per jaar een nieuw portfolio met nieuwe ideeën
+- Je portfolio mag laten zien wie jij bent, het hoeft niet strak en "standaard" te zijn
+- Een portfolio is zelf ook een project waarin je je skills kunt laten zien
+
+**Wat ik heb geleerd**
+
+- Inspiratie verzamelen is een vast onderdeel van het proces en geen afleiding
+- Mijn portfolio mag meegroeien en hoeft nooit "af" te zijn
